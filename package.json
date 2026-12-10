@@ -1,0 +1,12 @@
+{
+  "name": "pi2-mvp-agendamento",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MVP funcional do Sistema de Gestão de Atendimento para Pequenos Negócios - fluxo principal de agendamento.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
